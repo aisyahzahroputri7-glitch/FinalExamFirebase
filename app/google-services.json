@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "737204400487",
+    "project_id": "finalexamdb-8b16e",
+    "storage_bucket": "finalexamdb-8b16e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:737204400487:android:611eff99bfbc2429e77fc2",
+        "android_client_info": {
+          "package_name": "com.mobappdev.finalexamfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3IjIpxcOX-FCZMdnlZAo7YYxQQd1QZIY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
